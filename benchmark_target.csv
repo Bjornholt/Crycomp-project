@@ -1,0 +1,29 @@
+experiment,scheme,vector_length,output_bound,operation,repeats,median_ms
+output_bound,ABDP15 finite field,8,1,decrypt,25,104.997
+output_bound,ALS16,8,1,decrypt,25,959.149
+output_bound,ABDP15 finite field,8,16,decrypt,25,106.743
+output_bound,ALS16,8,16,decrypt,25,952.652
+output_bound,ABDP15 finite field,8,256,decrypt,25,105.961
+output_bound,ALS16,8,256,decrypt,25,950.926
+output_bound,ABDP15 finite field,8,4096,decrypt,25,110.788
+output_bound,ALS16,8,4096,decrypt,25,958.976
+vector_length,ABDP15 finite field,2,1,encrypt,5,309.796
+vector_length,ABDP15 finite field,2,1,decrypt,5,103.868
+vector_length,ALS16,2,1,encrypt,5,1151.664
+vector_length,ALS16,2,1,decrypt,5,975.252
+vector_length,ABDP15 finite field,4,1,encrypt,5,512.652
+vector_length,ABDP15 finite field,4,1,decrypt,5,104.054
+vector_length,ALS16,4,1,encrypt,5,1932.161
+vector_length,ALS16,4,1,decrypt,5,962.479
+vector_length,ABDP15 finite field,8,1,encrypt,5,923.036
+vector_length,ABDP15 finite field,8,1,decrypt,5,104.132
+vector_length,ALS16,8,1,encrypt,5,3422.759
+vector_length,ALS16,8,1,decrypt,5,976.015
+vector_length,ABDP15 finite field,16,1,encrypt,5,1740.947
+vector_length,ABDP15 finite field,16,1,decrypt,5,104.375
+vector_length,ALS16,16,1,encrypt,5,6574.815
+vector_length,ALS16,16,1,decrypt,5,954.605
+vector_length,ABDP15 finite field,32,1,encrypt,5,3386.312
+vector_length,ABDP15 finite field,32,1,decrypt,5,106.037
+vector_length,ALS16,32,1,encrypt,5,12521.913
+vector_length,ALS16,32,1,decrypt,5,956.139
