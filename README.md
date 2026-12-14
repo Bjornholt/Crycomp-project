@@ -1,4 +1,4 @@
-These schemes is run with Sage/Python
+These schemes are run with Sage/Python
 
 For the Check of correctness for both schemes run:
 Sage -python check_blood_types.py
